@@ -1,0 +1,1 @@
+fastapi>=0.115\nuvicorn[standard]>=0.30\npython-multipart>=0.0.9\nedge-tts>=7.0.0\nopenai>=1.50.0\npillow>=10.0.0\n

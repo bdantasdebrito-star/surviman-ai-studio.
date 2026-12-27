@@ -1,0 +1,17 @@
+GUIA RÁPIDO DE INSTALAÇÃO (ANDROID)
+
+1) Baixe e extraia este ZIP no celular (Files ou ZArchiver).
+2) Crie uma conta em https://github.com/ e entre.
+3) Abra https://github.com/new e crie um repositório chamado surviman-ai-studio.
+4) No repositório, toque Add file > Upload files. Envie TODOS os arquivos e pastas que estão dentro da pasta Surviman_AI_Studio extraída (app.py, index.html, requirements.txt, Dockerfile, render.yaml etc). Não envie só o ZIP. Toque Commit changes.
+5) Crie conta/entre em https://render.com/ e conecte sua conta GitHub.
+6) No Render, escolha New > Blueprint (ou New > Web Service se Blueprint não aparecer).
+7) Selecione o repositório surviman-ai-studio. Se escolher Blueprint, o Render lê render.yaml; confirme a criação do serviço. Se escolher Web Service, selecione Docker e confirme o repositório.
+8) Aguarde o deploy. O primeiro build pode demorar vários minutos.
+9) Abra o endereço *.onrender.com gerado pelo Render no Chrome. Digite um tema e toque GERAR VÍDEO.
+
+CHAVE OPENAI (OPCIONAL): sem chave, o app usa roteiro simples de demonstração. Para roteiro criado por IA, no painel Render > serviço > Environment, adicione OPENAI_API_KEY com sua chave. A API pode cobrar separadamente. Nunca coloque a chave no index.html nem compartilhe.
+
+NOTAS: este MVP gera vídeo gráfico narrado, com zoom e legendas/roteiro no resultado; ainda não cria cenas cinematográficas de vídeo IA ou personagens 3D complexos. edge-tts precisa de internet e pode sofrer alterações de disponibilidade. O plano gratuito de hospedagem pode suspender o serviço, limitar processamento e não ser confiável para vídeos longos.
+
+Se der erro de deploy, abra Render > Logs e copie a mensagem de erro para suporte.
